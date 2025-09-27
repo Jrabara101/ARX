@@ -1,4 +1,5 @@
-﻿using FSTeam4_Johnrick.Database;
+﻿using FSTeam4_Johnrick.Commands.Response;
+using FSTeam4_Johnrick.Database;
 using FSTeam4_Johnrick.Model;
 using Microsoft.EntityFrameworkCore;
 
@@ -33,5 +34,10 @@ public class TestRepositoryData : IRepository<TestModel>
         await _context.TestModels.AddAsync(testModel);
         await _context.SaveChangesAsync();
         return "Success";
+    }
+
+    public Task<CreateResponse> AddAsync(TestModel model)
+    {
+        throw new NotImplementedException();
     }
 }
