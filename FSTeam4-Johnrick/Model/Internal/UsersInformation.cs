@@ -17,7 +17,7 @@ public class UsersInformation
     
     [Required]
     [StringLength(50)]
-    public string MiddleName { get; set; }
+    public string? MiddleName { get; set; }
     
     [Required]
     [StringLength(50)]
